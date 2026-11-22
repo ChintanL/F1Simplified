@@ -1205,7 +1205,7 @@
       {
        "position": "1",
        "grid": "2",
-       "points": "0",
+       "points": "25",
        "Driver": {
         "givenName": "Max",
         "familyName": "Verstappen",
@@ -1224,7 +1224,7 @@
       {
        "position": "2",
        "grid": "4",
-       "points": "0",
+       "points": "18",
        "Driver": {
         "givenName": "Lando",
         "familyName": "Norris",
@@ -1243,7 +1243,7 @@
       {
        "position": "3",
        "grid": "7",
-       "points": "0",
+       "points": "15",
        "Driver": {
         "givenName": "Oscar",
         "familyName": "Piastri",
@@ -1262,7 +1262,7 @@
       {
        "position": "4",
        "grid": "1",
-       "points": "0",
+       "points": "12",
        "Driver": {
         "givenName": "Kimi",
         "familyName": "Antonelli",
@@ -1281,7 +1281,7 @@
       {
        "position": "5",
        "grid": "9",
-       "points": "0",
+       "points": "10",
        "Driver": {
         "givenName": "Pierre",
         "familyName": "Gasly",
@@ -1300,7 +1300,7 @@
       {
        "position": "6",
        "grid": "10",
-       "points": "0",
+       "points": "8",
        "Driver": {
         "givenName": "Franco",
         "familyName": "Colapinto",
@@ -1319,7 +1319,7 @@
       {
        "position": "7",
        "grid": "12",
-       "points": "0",
+       "points": "6",
        "Driver": {
         "givenName": "Lewis",
         "familyName": "Hamilton",
@@ -1338,7 +1338,7 @@
       {
        "position": "8",
        "grid": "14",
-       "points": "0",
+       "points": "4",
        "Driver": {
         "givenName": "Carlos",
         "familyName": "Sainz",
@@ -1357,7 +1357,7 @@
       {
        "position": "9",
        "grid": "3",
-       "points": "0",
+       "points": "2",
        "Driver": {
         "givenName": "George",
         "familyName": "Russell",
@@ -1376,7 +1376,7 @@
       {
        "position": "10",
        "grid": "11",
-       "points": "0",
+       "points": "1",
        "Driver": {
         "givenName": "Charles",
         "familyName": "Leclerc",
@@ -1451,25 +1451,6 @@
       },
       {
        "position": "14",
-       "grid": "5",
-       "points": "0",
-       "Driver": {
-        "givenName": "Isack",
-        "familyName": "Hadjar",
-        "code": "HAD",
-        "number": 6,
-        "photo": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/I/ISAHAD01_Isack_Hadjar/isahad01.png.transform/1col/image.png"
-       },
-       "Constructor": {
-        "name": "Red Bull Racing"
-       },
-       "Time": {
-        "time": "+36.488s"
-       },
-       "status": "Finished"
-      },
-      {
-       "position": "15",
        "grid": "8",
        "points": "0",
        "Driver": {
@@ -1484,6 +1465,25 @@
        },
        "Time": {
         "time": "+36.588s"
+       },
+       "status": "Finished"
+      },
+      {
+       "position": "15",
+       "grid": "5",
+       "points": "0",
+       "Driver": {
+        "givenName": "Isack",
+        "familyName": "Hadjar",
+        "code": "HAD",
+        "number": 6,
+        "photo": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/I/ISAHAD01_Isack_Hadjar/isahad01.png.transform/1col/image.png"
+       },
+       "Constructor": {
+        "name": "Red Bull Racing"
+       },
+       "Time": {
+        "time": "+46.488s"
        },
        "status": "Finished"
       },

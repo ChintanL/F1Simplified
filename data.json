@@ -714,7 +714,7 @@
       },
       {
        "position": "3",
-       "points": "292",
+       "points": "294",
        "Driver": {
         "givenName": "George",
         "familyName": "Russell",
@@ -731,7 +731,7 @@
       },
       {
        "position": "4",
-       "points": "286",
+       "points": "284",
        "Driver": {
         "givenName": "Lando",
         "familyName": "Norris",
@@ -1104,7 +1104,7 @@
      "ConstructorStandings": [
       {
        "position": "1",
-       "points": "734",
+       "points": "736",
        "Constructor": {
         "name": "Mercedes",
         "colour": "00D7B6"
@@ -1120,18 +1120,18 @@
       },
       {
        "position": "3",
-       "points": "486",
-       "Constructor": {
-        "name": "McLaren",
-        "colour": "F47600"
-       }
-      },
-      {
-       "position": "4",
        "points": "485",
        "Constructor": {
         "name": "Red Bull Racing",
         "colour": "4781D7"
+       }
+      },
+      {
+       "position": "4",
+       "points": "484",
+       "Constructor": {
+        "name": "McLaren",
+        "colour": "F47600"
        }
       },
       {
